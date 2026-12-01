@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="佳佳甜品">
+  <defs>
+    
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#162A45"/>
+          <stop offset="100%" stop-color="#254268"/>
+        </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  
+        <circle cx="670" cy="110" r="130" fill="#E05A47" opacity="0.16"/>
+        <circle cx="110" cy="420" r="95" fill="#F4F6F8" opacity="0.06"/>
+        <!-- Neon street sign motif -->
+        <rect x="590" y="55" width="160" height="62" rx="10" fill="none" stroke="#E05A47" stroke-width="3" opacity="0.85"/>
+        <text x="670" y="94" text-anchor="middle" fill="#E05A47" font-size="22" font-weight="700" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">香港必食</text>
+        
+  <rect x="56" y="178" width="170" height="36" rx="18" fill="#E05A47"/>
+  <text x="141" y="202" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">實吃美食 06</text>
+  <text x="56" y="262" text-anchor="start" fill="#FFFFFF" font-size="36" font-weight="700" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">佳佳甜品</text>
+  <text x="56" y="306" text-anchor="start" fill="#CBD5E1" font-size="20" font-weight="400" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">米芝蓮推薦芝麻糊與薑汁湯圓</text>
+  <text x="772" y="478" text-anchor="end" fill="#94A3B8" font-size="13" font-family="monospace">PLACEHOLDER · assets/images/food-06.svg</text>
+</svg>

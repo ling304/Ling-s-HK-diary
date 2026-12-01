@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="赤柱市集與美利樓">
+  <defs>
+    
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#18304F"/>
+          <stop offset="100%" stop-color="#284870"/>
+        </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  
+        <!-- Double-decker tram minimalist silhouette -->
+        <g transform="translate(565, 290)" opacity="0.22" fill="#F4F6F8">
+          <rect x="0" y="0" width="175" height="125" rx="14"/>
+          <rect x="16" y="18" width="38" height="34" rx="4" fill="#162A45"/>
+          <rect x="68" y="18" width="38" height="34" rx="4" fill="#162A45"/>
+          <rect x="120" y="18" width="38" height="34" rx="4" fill="#162A45"/>
+          <rect x="16" y="68" width="38" height="34" rx="4" fill="#162A45"/>
+          <rect x="68" y="68" width="38" height="34" rx="4" fill="#162A45"/>
+          <rect x="120" y="68" width="38" height="34" rx="4" fill="#162A45"/>
+        </g>
+        <circle cx="680" cy="115" r="70" fill="#E05A47" opacity="0.22"/>
+        
+  <rect x="56" y="178" width="170" height="36" rx="18" fill="#E05A47"/>
+  <text x="141" y="202" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">推薦景點 06</text>
+  <text x="56" y="262" text-anchor="start" fill="#FFFFFF" font-size="36" font-weight="700" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">赤柱市集與美利樓</text>
+  <text x="56" y="306" text-anchor="start" fill="#CBD5E1" font-size="20" font-weight="400" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">港島南區慢步調 × 歐風海畔漫遊</text>
+  <text x="772" y="478" text-anchor="end" fill="#94A3B8" font-size="13" font-family="monospace">PLACEHOLDER · assets/images/spot-06.svg</text>
+</svg>
